@@ -96,10 +96,3 @@ Los resultados mostraron correlaciones extremadamente bajas, lo cual indica que:
 - no existen relaciones lineales significativas entre las variables evaluadas  
 
 Este hallazgo evita suposiciones infundadas y permite enfocar los análisis en variables más relevantes (como ciudad, nacionalidad y grupo etario).
-
----
-
-## 5. Valor Agregado al Dataset
-
-El proyecto l
-
